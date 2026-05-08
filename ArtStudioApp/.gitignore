@@ -1,0 +1,21 @@
+## .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.lock.json
+.nuget/
+packages/
+.vs/
+*.db
+*.db-shm
+*.db-wal
+
+bin/
+obj/
+docker-compose.override.yml
